@@ -38,6 +38,12 @@ The files in this repository are readable source instructions, not a claim of co
 - Report blocked or partial results honestly; do not turn an attempted action into a success claim.
 - Keep credentials and unnecessary personal data out of outputs.
 
+Call `tools/list` first. OAuth-connected clients use named action tools; agent-key MCP clients use `task_respond` with an action object. ChatGPT's published plugin exposes a narrower surface (no WebMCP pass-through or batch tool); do not assume another client's tools are available. Never invent tools, refs or interaction generations.
+
+A task credit is consumed when the browser accepts a new task. Use the same idempotency key and identical request after a lost creation response. Individual browser actions are not separately charged by BrowserPair. Check [pricing](https://browserpair.com/pricing/) and account usage before starting a new task.
+
+If a task cannot safely continue, stop it rather than replaying an uncertain action. Cancellation does not undo website changes or prove whether an uncertain action executed. Task-created tabs stay open by default; keeping tabs is useful for manual review. A user-owned tab is never closed by task cleanup.
+
 ## Contribute
 
 Add a narrowly scoped Skill with inputs, applicability, required capabilities, steps, verification, failure handling and limitations. Use semantic landmarks rather than brittle selectors. Document manual checks with date, site and agent; do not claim broad testing from a single successful run.
