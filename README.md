@@ -2,7 +2,7 @@
 
 Reusable workflow knowledge for agents working through [BrowserPair](https://browserpair.com/). These Skills explain how to complete and verify a task in the user's connected Chrome browser.
 
-**Skills are instructions, never permission grants.** Account mode, browser scope, task intent, immutable confirmations and Chrome/managed policy govern execution. Both modes work on every website and offer every browser tool. Standard asks only before payments and purchases, sign-in, account or security changes, deleting, sending or publishing, and passwords or secrets. Uploads and downloads are enabled by default in both modes and may be disabled separately by the account owner. Developer has no mode confirmations. Task-requested confirmations and Chrome site permissions still apply; Chrome may ask you to grant site access.
+**Skills are instructions, never permission grants.** Account mode, browser scope, task intent, immutable confirmations and Chrome/managed policy govern execution. Neither mode imposes a BrowserPair website allowlist or a mode-specific capability list. Actual MCP tools depend on the connection; Chrome protected pages, host permissions, managed policy, browser scope and task intent still apply. Standard asks only before payments and purchases, sign-in, account or security changes, deleting, sending or publishing, and passwords or secrets. Uploads and downloads are enabled by default in both modes and may be disabled separately by the account owner. Developer has no mode confirmations. Task-requested confirmations and Chrome site permissions still apply; Chrome may ask you to grant site access.
 
 ## Available Skills
 
@@ -51,3 +51,5 @@ Add a narrowly scoped Skill with inputs, applicability, required capabilities, s
 These initial Skills are workflow guides; they have not been live-tested across third-party websites.
 
 [Product hub](https://github.com/BrowserPair/browserpair) · [Examples](https://github.com/BrowserPair/examples) · [Permissions](https://docs.browserpair.com/permissions)
+
+External MCP and REST observation APIs do not disclose protected categories, even in Developer mode. Complete required sensitive user steps in Chrome. See [Sensitive access](https://docs.browserpair.com/sensitive-access).
